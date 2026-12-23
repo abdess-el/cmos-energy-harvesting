@@ -1,6 +1,6 @@
 # CMOS Energy Harvesting System Modeling and Optimization for Ultra-Low-Power IoT Devices
 
-**Author:** EL OMARY ABDESSAMAD · [العربية](README_ar.md)
+**Author:** EL OMARY ABDESSAMAD · 
 
 RF energy harvesting chain simulated with **ngspice** and **Python** using the public
 **PTM 65 nm** predictive model.
