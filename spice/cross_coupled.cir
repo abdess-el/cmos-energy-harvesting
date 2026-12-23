@@ -1,0 +1,20 @@
+* cross_coupled rectifier
+.include "../models/ptm65.lib"
+.temp 27.0
+Vs src rfn SIN(0 1.0 915000000.0)
+Rs src rfp 1000.0
+Vout out 0 0.6
+Cp rfp 0 5f
+Cn rfn 0 5f
+M1 rfp rfn 0 0 nmos W=1.494e-06 L=6.5e-08 M=1 delvto=0.0
+M2 rfn rfp 0 0 nmos W=1.494e-06 L=6.5e-08 M=1 delvto=0.0
+M3 rfp rfn out out pmos W=2.033e-06 L=6.5e-08 M=3 delvto=-0.0
+M4 rfn rfp out out pmos W=2.033e-06 L=6.5e-08 M=3 delvto=-0.0
+.control
+set wr_singlescale
+set wr_vecnames
+tran 1.093e-11 6.55738e-08 0 1.093e-11
+wrdata out.txt v(src) v(rfp) v(rfn) i(Vout) i(Vs)
+quit
+.endc
+.end

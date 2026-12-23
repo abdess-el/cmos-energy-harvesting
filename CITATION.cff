@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you use this project, please cite it."
+title: "CMOS Energy Harvesting System Modeling and Optimization for Ultra-Low-Power IoT Devices"
+authors:
+  - name: "EL OMARY ABDESSAMAD"
+version: 1.0.0
+license: MIT
+date-released: "2026-12-23"

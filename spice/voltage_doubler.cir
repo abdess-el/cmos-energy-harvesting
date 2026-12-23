@@ -1,0 +1,19 @@
+* voltage_doubler rectifier
+.include "../models/ptm65.lib"
+.temp 27.0
+Vs src 0 SIN(0 1.0 915000000.0)
+Rs src rfp 1000.0
+Vn rfn 0 0
+Vout out 0 0.6
+Cc rfp mid 5p
+Rleak mid 0 10meg
+M1 0 0 mid 0 nmos W=1.494e-06 L=6.5e-08 M=1 delvto=0.0
+M2 mid mid out 0 nmos W=1.494e-06 L=6.5e-08 M=1 delvto=0.0
+.control
+set wr_singlescale
+set wr_vecnames
+tran 1.093e-11 6.55738e-08 0 1.093e-11
+wrdata out.txt v(src) v(rfp) v(rfn) i(Vout) i(Vs)
+quit
+.endc
+.end
